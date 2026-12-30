@@ -4,7 +4,7 @@ A Python message classifier using a count vectorizer and a multinomial naive Bay
 
 ## Run locally
 
-Place the training CSV at `spam.csv` in this folder. It must contain `v1` labels (`ham` or `spam`) and `v2` message text. The dataset is not included here. Use a dataset you have permission to use.
+The included `spam.csv` contains labeled SMS messages. The scripts use the `v1` label and `v2` text columns.
 
 ```bash
 python3 -m pip install -r requirements.txt
@@ -12,6 +12,12 @@ python3 spam.py
 # Optional desktop interface
 python3 spam_app.py
 ```
+
+Run these commands from the repository root. Tkinter is required for the desktop interface.
+
+## Dataset
+
+The included CSV is adapted from the [SMS Spam Collection](https://doi.org/10.24432/C5CC84) by Tiago Almeida and José María Gómez Hidalgo, distributed by the UCI Machine Learning Repository under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original tab-separated data was converted to CSV and URLs, email addresses and long number sequences were replaced with placeholders. This is an SMS dataset used for message classification.
 
 ## Attribution
 

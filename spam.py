@@ -6,7 +6,7 @@ from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.metrics import accuracy_score
 
-df = pd.read_csv("spam.csv", encoding='latin-1')
+df = pd.read_csv("spam.csv", encoding='utf-8')
 df = df[['v1', 'v2']]
 df.columns = ['label', 'message']
 
